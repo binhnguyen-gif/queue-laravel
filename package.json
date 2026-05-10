@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "pdf2json": "^4.0.3",
+    "pdf2md": "^1.0.2",
+    "pdfjs-dist": "^3.11.174"
+  }
+}
